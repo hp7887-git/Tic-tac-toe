@@ -13,6 +13,8 @@ public class Tictactoe{
         performToss();
         printBoard();
 
+        int slot = getUserSlot();
+        System.out.println("You selected slot: " + slot);
     }
 
     public static void initializeBoard() {
@@ -54,4 +56,12 @@ public class Tictactoe{
         }
     }
 
+    public static int getUserSlot() {
+        java.util.Scanner sc = new java.util.Scanner(System.in);
+
+        System.out.print("Enter a slot number (1-9): ");
+        int slot = sc.nextInt();
+
+        return slot;
+    }
 }
